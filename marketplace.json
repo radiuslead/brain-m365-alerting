@@ -1,0 +1,64 @@
+{
+  "name": "brain-m365-alerting",
+  "version": "1.0.0",
+  "description": "AI brain pack for M365 administrators and Power Platform developers migrating Office 365 connector alerting to Power Automate Workflows before the April 2026 retirement deadline. Covers connector auditing, shared mailbox bridges, webhook migration, alert routing, compliance, ITSM integration, and flow documentation.",
+  "author": {
+    "name": "AgentBrains",
+    "email": "partnerships@radiuslead.com",
+    "github": "radiuslead"
+  },
+  "repository": "https://github.com/radiuslead/brain-m365-alerting",
+  "category": "vertical",
+  "keywords": ["Microsoft 365", "Power Automate", "Teams", "alerting", "Office 365 connectors", "webhook", "shared mailbox", "ITSM", "ServiceNow", "M365 admin"],
+  "install": "/plugin marketplace add radiuslead/brain-m365-alerting",
+  "skills": [
+    {
+      "name": "connector-migration-analyzer",
+      "path": "skills/connector-migration-analyzer",
+      "version": "1.0.0",
+      "description": "Audit existing Office 365 connectors, score migration priority (Critical/Important/Low), and produce a phased migration roadmap before the April 2026 retirement deadline."
+    },
+    {
+      "name": "shared-mailbox-bridge",
+      "path": "skills/shared-mailbox-bridge",
+      "version": "1.0.0",
+      "description": "Build Power Automate flows bridging shared mailboxes to Teams channels. 4 flow patterns: basic, filtered, severity-routed, and adaptive card with action buttons. Includes PowerShell for mailbox permissions."
+    },
+    {
+      "name": "power-automate-flow-builder",
+      "path": "skills/power-automate-flow-builder",
+      "version": "1.0.0",
+      "description": "Generate complete Power Automate flow step-by-step guides for 5 alerting patterns: email bridge, HTTP webhook, scheduled digest, approval flow, and monitoring API poller."
+    },
+    {
+      "name": "teams-webhook-configurator",
+      "path": "skills/teams-webhook-configurator",
+      "version": "1.0.0",
+      "description": "Configure Power Automate Workflows webhooks as drop-in replacements for retired Office 365 incoming webhooks. Covers URL creation, payload format migration (MessageCard to Adaptive Card), source system updates, and validation."
+    },
+    {
+      "name": "alert-routing-designer",
+      "path": "skills/alert-routing-designer",
+      "version": "1.0.0",
+      "description": "Design multi-channel alert routing with severity classification, business hours logic, @mention strategy, channel structure recommendations, and alert noise reduction patterns."
+    },
+    {
+      "name": "compliance-checker",
+      "path": "skills/compliance-checker",
+      "version": "1.0.0",
+      "description": "Audit Power Automate flows for security and governance issues. Covers service account ownership, hardcoded credentials, DLP policies, error handling, audit log retention, and IT audit checklists."
+    },
+    {
+      "name": "incident-ticket-integrator",
+      "path": "skills/incident-ticket-integrator",
+      "version": "1.0.0",
+      "description": "Connect Teams alerts to ITSM systems (ServiceNow, Jira, Remedy). Auto-create tickets from alerts, bi-directional status sync, and Teams adaptive cards with ticket action buttons."
+    },
+    {
+      "name": "flow-documentation-writer",
+      "path": "skills/flow-documentation-writer",
+      "version": "1.0.0",
+      "description": "Generate technical specifications, ITSM change requests, support runbooks, and knowledge base articles for Power Automate flows. Designed for IT handover and audit compliance."
+    }
+  ]
+}
